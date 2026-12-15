@@ -1,16 +1,14 @@
-## Hi there 👋
+# João Victor Acioly
 
-<!--
-**joaoacioly007-tech/joaoacioly007-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor de software em Maceió/AL, focado em aplicações web leves, automação e produtos SaaS práticos. Estudante de Cibersegurança.
 
-Here are some ideas to get you started:
+## O que eu construo
+- **Plataforma educacional com IA** — correção de redações por banca (ENEM, FUVEST, FGV, CESGRANRIO, CEBRASPE), com nota por critério e relatório em PDF
+- **Sistema de afiliados com automação de WhatsApp** — gestão de afiliados, dashboard web e SQLite
+- **Aplicativo multiagente** — agentes especializados trabalhando em sequência a partir de uma ideia
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Stack
+Node.js • JavaScript/HTML/CSS • Express.js • PostgreSQL • SQLite • Chart.js • PDFKit • PM2 • Baileys • Linux • Git/GitHub
+
+## Interesses
+Cibersegurança, automação, software leve e eficiente, open source e empreendedorismo.
